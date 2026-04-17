@@ -147,7 +147,9 @@ document.addEventListener("DOMContentLoaded", function () {
         "NLP": "Natural Language Processing techniques for text classification and analysis, including spam detection models.",
         "ML": "Machine Learning model development with Scikit-learn, including classification models and feature engineering.",
         "Competitive Programming": "Actively solving algorithmic challenges on platforms like CodeChef, demonstrating strong problem-solving abilities and a deep understanding of DSA.",
-        "Prompt Engineering": "Skilled in designing and refining effective prompts for large language models like Google Gemini, ChatGPT to achieve specific, nuanced, and high-quality outputs."
+        "Prompt Engineering": "Skilled in designing and refining effective prompts for large language models like Google Gemini, ChatGPT to achieve specific, nuanced, and high-quality outputs.",
+        "Jira": "Agile project management and issue tracking using Jira. Experience in managing sprint workflows and tracking project progress.",
+        "SwiftUI": "Developing modern, responsive, and intuitive iOS applications using SwiftUI framework."
     };
     const skillStars = document.querySelectorAll('.skill-star');
     const skillInfoDisplay = document.querySelector('.skill-info-display');
@@ -208,7 +210,13 @@ document.addEventListener("DOMContentLoaded", function () {
             [13, 0], [13, 5], [13, 8],
 
             // new conn for star 14
-            [14, 2], [14, 6], [14, 9]
+            [14, 2], [14, 6], [14, 9],
+
+            // new conn for star 15 (Jira)
+            [15, 9], [15, 2],
+
+            // new conn for star 16 (SwiftUI)
+            [16, 14], [16, 6]
         ];
 
         const constellationRect = constellation.getBoundingClientRect();

@@ -607,6 +607,14 @@ nav {
   top: 45%;
   left: 80%;
 }
+.skill-star:nth-child(16) {
+  top: 90%;
+  left: 45%;
+}
+.skill-star:nth-child(17) {
+  top: 55%;
+  left: 90%;
+}
 
 .connection {
   position: absolute;

@@ -18,6 +18,18 @@
 </head>
 
 <body>
+    <!-- Night sky aurora background layer -->
+    <div class="aurora-layer" aria-hidden="true"></div>
+
+    <!-- Page indicator dots (desktop) -->
+    <nav class="page-indicators" aria-label="Page navigation">
+        <div class="page-indicator-dot active" data-target="home" data-label="Home"></div>
+        <div class="page-indicator-dot" data-target="skills" data-label="Skills"></div>
+        <div class="page-indicator-dot" data-target="projects" data-label="Projects"></div>
+        <div class="page-indicator-dot" data-target="journey" data-label="Journey"></div>
+        <div class="page-indicator-dot" data-target="achievements" data-label="Achievements"></div>
+        <div class="page-indicator-dot" data-target="contact" data-label="Contact"></div>
+    </nav>
     <div class="loading-screen">
         <div class="loading-content">
             <div class="loading-spinner"></div>
@@ -30,22 +42,22 @@
                 <div class="logo">Ketaki's Portfolio</div>
                 <ul class="nav-links">
                     <li>
-                        <a href="#home">Home</a>
+                        <a href="#home" data-page="home">Home</a>
                     </li>
                     <li>
-                        <a href="#skills">Skills</a>
+                        <a href="#skills" data-page="skills">Skills</a>
                     </li>
                     <li>
-                        <a href="#projects">Projects</a>
+                        <a href="#projects" data-page="projects">Projects</a>
                     </li>
                     <li>
-                        <a href="#journey">Journey</a>
+                        <a href="#journey" data-page="journey">Journey</a>
                     </li>
                     <li>
-                        <a href="#achievements">Achievements</a>
+                        <a href="#achievements" data-page="achievements">Achievements</a>
                     </li>
                     <li>
-                        <a href="#contact">Contact</a>
+                        <a href="#contact" data-page="contact">Contact</a>
                     </li>
                 </ul>
                 <div class="hamburger">
@@ -57,7 +69,7 @@
         </div>
     </header>
     <main>
-        <section class="hero" id="home">
+        <section class="hero active-page" id="home">
             <div class="container">
                 <div class="hero-content">
                     <div class="hero-text">
@@ -73,7 +85,7 @@
                             and functional. Welcome to my corner of the universe.
                         </p>
                         <div class="hero-buttons">
-                            <a href="#contact" class="btn">Get in Touch</a>
+                            <a href="#contact" class="btn" data-page="contact">Get in Touch</a>
                             <a href="https://drive.google.com/file/d/1oAdhnmTle1qg96WwKa3H_Vug7cy0Zp2v/view?usp=sharing"
                                 id="view-resume" class="btn" target="_blank" rel="noopener noreferrer">
                                 View Resume
@@ -104,9 +116,7 @@
                     </div>
                 </div>
             </div>
-            <a href="#skills" class="scroll-down-link" aria-label="Scroll down">
-                <i class="fas fa-chevron-down"></i>
-            </a>
+            
         </section>
         <section class="skills" id="skills">
             <div class="container">
@@ -187,6 +197,27 @@
                             <i class="fab fa-swift"></i>
                             <div class="skill-dot"></div>
                         </div>
+                        <div class="skill-star" data-skill="HTML/CSS">
+                            <i class="fab fa-html5"></i>
+                            <div class="skill-dot"></div>
+                        </div>
+                        <div class="skill-star" data-skill="Figma">
+                            <i class="fab fa-figma"></i>
+                            <div class="skill-dot"></div>
+                        </div>
+                        <div class="skill-star" data-skill="Supabase">
+                            <i class="fas fa-database"></i>
+                            <div class="skill-dot"></div>
+                        </div>
+                        <div class="skill-star" data-skill="Bootstrap">
+                            <i class="fab fa-bootstrap"></i>
+                            <div class="skill-dot"></div>
+                        </div>
+                        <div class="skill-star" data-skill="Java">
+                            <i class="fab fa-java"></i>
+                            <div class="skill-dot"></div>
+                        </div>
+                    </div>
                     </div>
                     <div class="skill-info-display">
                         <h2 class="skill-info-name">Select a skill</h2>
@@ -210,6 +241,16 @@
                     <div class="project-card" data-tilt>
                         <div class="project-image" data-category="E-commerce">
                             <img src="images/project-sangli-creations.png" alt="Sangli Creations Project">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Sangli-Creations" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://sangli-creations.vercel.app/" target="_blank" rel="noopener noreferrer" title="Link">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3><i class="fa-solid fa-om project-icon"></i>Sangli Creations</h3>
@@ -225,10 +266,10 @@
                                 <span>WhatsApp API</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://github.com/Kool-K/Sangli-Creations" target="_blank" class="btn-link">
+                                <a href="https://github.com/Kool-K/Sangli-Creations" target="_blank" rel="noopener noreferrer" class="btn-link">
                                     <i class="fa-brands fa-github"></i> Source Code
                                 </a>
-                                <a href="https://sangli-creations.vercel.app/" target="_blank" class="btn-link">
+                                <a href="https://sangli-creations.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-link">
                                     <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
                                 </a>
                             </div>
@@ -237,6 +278,16 @@
                     <div class="project-card">
                         <div class="project-image" data-category="Full Stack">
                             <img src="images/project-pathfinder.png" alt="Pathfinder Algorithm Visualizer">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Pathfinder.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://pathfinder-fbw4.onrender.com/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -268,12 +319,24 @@
                                     Live Demo
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
                     <div class="project-card">
                         <div class="project-image" data-category="Game">
                             <img src="images/project-shuffled.png" alt="Shuffled - Retro Puzzle Game">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Shuffled.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://kool-k.github.io/Shuffled/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -302,12 +365,24 @@
                                     Live Demo
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
                     <div class="project-card">
                         <div class="project-image" data-category="Web App">
                             <img src="images/project-hitaayu.png" alt="Hitaayu Ayurvedic Clinic Website">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Hitaayu-Ayurvedic-Clinic.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://kool-k.github.io/Hitaayu-Ayurvedic-Clinic/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -338,12 +413,24 @@
                                     View Site
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
                     <div class="project-card">
                         <div class="project-image" data-category="Game">
                             <img src="images/project-escape.png" alt="Nobita's Great Escape Game">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Grand-Escape-Game" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://kool-k.github.io/Grand-Escape-Game/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -373,6 +460,8 @@
                                     Live Demo
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
@@ -381,11 +470,11 @@
                             <img src="images/project-zorvyn-dashboard.png" alt="Zorvyn Finance Dashboard">
                             <div class="project-overlay">
                                 <div class="project-links">
-                                    <a href="https://github.com/Kool-K/Finance-Dashboard-Zorvyn" target="_blank"
+                                    <a href="https://github.com/Kool-K/Finance-Dashboard-Zorvyn" target="_blank" rel="noopener noreferrer"
                                         title="View Source Code">
                                         <i class="fab fa-github"></i>
                                     </a>
-                                    <a href="https://finance-dashboard-zorvyn-ketaki.vercel.app/" target="_blank"
+                                    <a href="https://finance-dashboard-zorvyn-ketaki.vercel.app/" target="_blank" rel="noopener noreferrer"
                                         title="Live Demo">
                                         <i class="fas fa-external-link-alt"></i>
                                     </a>
@@ -415,6 +504,8 @@
                                     Live Demo
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
@@ -422,6 +513,16 @@
                     <div class="project-card">
                         <div class="project-image" data-category="AI">
                             <img src="images/project-oh-my-omega.png" alt="Oh My Omega - AI Tutor">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://v0-oh-my-omega-frontend.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="https://gemini.google.com/gem/1zFSwGhqNaTB0gFnwGatG3HKysRljNgm6?usp=sharing" target="_blank" rel="noopener noreferrer" title="Try Gemini Gem">
+                                        <i class="fas fa-gem"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -456,12 +557,24 @@
                                     <i class="fas fa-gem">
                                     </i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
                     <div class="project-card">
                         <div class="project-image" data-category="AI / ML">
                             <img src="images/project-readme-generator.png" alt="AI-Powered README Generator">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Github-README.md-Generator-Website-Version-1-V1-.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://kool-k.github.io/Github-README.md-Generator-Website-Version-1-V1-/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -488,24 +601,36 @@
                                 <span>Render</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://github.com/Kool-K/Github-README.md-Generator-Website-Version-1-V1-.git"
+                                <a target="_blank" rel="noopener noreferrer" href="https://github.com/Kool-K/Github-README.md-Generator-Website-Version-1-V1-.git"
                                     class="btn-link">
                                     View Code
                                     <i class="fab fa-github">
                                     </i>
                                 </a>
-                                <a href="https://kool-k.github.io/Github-README.md-Generator-Website-Version-1-V1-/"
+                                <a target="_blank" rel="noopener noreferrer" href="https://kool-k.github.io/Github-README.md-Generator-Website-Version-1-V1-/"
                                     class="btn-link">
                                     Live Demo
                                     <i class="fas fa-external-link-alt">
                                     </i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
                     <div class="project-card">
                         <div class="project-image" data-category="AI / ML">
                             <img src="images/little-moonbeams.png" alt="Little Moonbeams AI Story Generator">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Little-moonbeams-ai-story-generator" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://kool-k.github.io/Little-moonbeams-ai-story-generator/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -542,6 +667,8 @@
                                     <i class="fas fa-external-link-alt">
                                     </i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
@@ -549,6 +676,13 @@
                     <div class="project-card">
                         <div class="project-image" data-category="AI / ML">
                             <img src="images/project-adobe-hackathon.png" alt="Pdf Parser Project">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -576,11 +710,13 @@
                                 <span>PyMuPDF</span>
                             </div>
                             <div class="project-links">
-                                <a href="#" class="btn-link">
+                                <a target="_blank" rel="noopener noreferrer" href="#" class="btn-link">
                                     View Code
                                     <i class="fab fa-github">
                                     </i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
@@ -588,6 +724,16 @@
                     <div class="project-card">
                         <div class="project-image" data-category="Web App">
                             <img src="images/project-retro-gramophone.png" alt="The Retro Gramophone Project">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/The-Retro-Gramophone" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://kool-k.github.io/The-Retro-Gramophone/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -617,6 +763,8 @@
                                     Live Demo
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
@@ -624,6 +772,16 @@
                     <div class="project-card">
                         <div class="project-image" data-category="UI/UX">
                             <img src="images/project-launchlens.png" alt="LaunchLens UI/UX Prototype">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/LaunchLens-Validate-Your-Idea.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://kool-k.github.io/LaunchLens-Validate-Your-Idea/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -643,16 +801,18 @@
                                 <span>JavaScript</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://github.com/Kool-K/LaunchLens-Validate-Your-Idea.git" class="btn-link">
+                                <a target="_blank" rel="noopener noreferrer" href="https://github.com/Kool-K/LaunchLens-Validate-Your-Idea.git" class="btn-link">
                                     View Code
                                     <i class="fab fa-github">
                                     </i>
                                 </a>
-                                <a href="https://kool-k.github.io/LaunchLens-Validate-Your-Idea/" class="btn-link">
+                                <a target="_blank" rel="noopener noreferrer" href="https://kool-k.github.io/LaunchLens-Validate-Your-Idea/" class="btn-link">
                                     Live Demo
                                     <i class="fas fa-external-link-alt">
                                     </i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
@@ -660,6 +820,16 @@
                     <div class="project-card">
                         <div class="project-image" data-category="Web App">
                             <img src="images/project-birthday-card.png" alt="Interactive Birthday Card Project">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Birthday-Website.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://kool-k.github.io/Birthday-Website/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -689,6 +859,8 @@
                                     Live Demo
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
@@ -696,6 +868,16 @@
                     <div class="project-card">
                         <div class="project-image" data-category="Web App">
                             <img src="images/project-moodmuse.png" alt="MoodMuse App">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/MoodMuse.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://kool-k.github.io/MoodMuse/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -729,12 +911,21 @@
                                     <i class="fas fa-external-link-alt">
                                     </i>
                                 </a>
+                            
+                                
                             </div>
                         </div>
                     </div>
                     <div class="project-card">
                         <div class="project-image" data-category="Full Stack">
                             <img src="images/project-pricing.png" alt="Dynamic Pricing System">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Dynamic-Pricing-System.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="project-content">
                             <h3>
@@ -757,10 +948,170 @@
                                 <span>CSS</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://github.com/Kool-K/Dynamic-Pricing-System.git" class="btn-link">
+                                <a target="_blank" rel="noopener noreferrer" href="https://github.com/Kool-K/Dynamic-Pricing-System.git" class="btn-link">
                                     View Code
                                     <i class="fab fa-github">
                                     </i>
+                                </a>
+                            
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image" data-category="iOS">
+                            <img src="images/project-handlehq.png" alt="Handle - iOS Personal Brand App">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/iosgroup17/MIT-Group17-iOS.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>
+                                <i class="fab fa-app-store-ios project-icon"></i>
+                                HandleHQ – Personal Branding
+                            </h3>
+                            <p>
+                                A state-driven iOS application for entrepreneurs to strategise and
+                                scale their personal brand and social media footprint. Built with a
+                                native Swift + SwiftUI stack.
+                            </p>
+                            <div class="project-tech">
+                                <span>Swift</span>
+                                <span>SwiftUI</span>
+                                <span>Storyboard</span>
+                                <span>Python</span>
+                                <span>Supabase</span>
+                                <span>RapidAPI</span>
+                            </div>
+                            
+                            <div class="project-links">
+                                <a href="https://github.com/iosgroup17/MIT-Group17-iOS.git" class="btn-link" target="_blank"
+                                    rel="noopener noreferrer">
+                                    View Code
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <!-- <a href="https://appetize.io/app/b_2omlcvcpvwmf6x5ek2n4pare6a" class="btn-link" target="_blank"
+                                    rel="noopener noreferrer">
+                                    Live Demo
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image" data-category="iOS">
+                            <img src="images/project-guide.png" alt="Guide - Emergency Response iOS App">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Guide-Emergency-Response-Hospitality-iOS-App.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://appetize.io/app/b_2omlcvcpvwmf6x5ek2n4pare6a" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>
+                                <i class="fas fa-shield-alt project-icon"></i>
+                                Guide – Emergency Response
+                            </h3>
+                            <p>
+                                An iOS emergency response platform for the hospitality sector,
+                                bridging communication gaps between guests and staff during crises.
+                                Features RAG-powered guidance via Gemini AI.
+                            </p>
+                            <div class="project-tech">
+                                <span>Swift</span>
+                                <span>SwiftUI</span>
+                                <span>Supabase</span>
+                                <span>Gemini AI</span>
+                                <span>RAG</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Kool-K/Guide-Emergency-Response-Hospitality-iOS-App.git" class="btn-link" target="_blank"
+                                    rel="noopener noreferrer">
+                                    View Code
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://appetize.io/app/b_2omlcvcpvwmf6x5ek2n4pare6a" class="btn-link" target="_blank"
+                                    rel="noopener noreferrer">
+                                    Live Demo
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-image" data-category="Web">
+                            <img src="images/project-JanMat.png" alt="JanMat - Voice of the People">
+                        </div>
+                        <div class="project-content">
+                            <h3>
+                                <i class="fas fa-vote-yea project-icon"></i>
+                                JanMat – Voice of the People
+                            </h3>
+                            <p>
+                                A non-partisan, educational civic-tech tool that simplifies the Indian election process through interactive, context-aware guidance powered by Gemini AI.
+                            </p>
+                            <div class="project-tech">
+                                <span>Next.js</span>
+                                <span>Tailwind 4</span>
+                                <span>Supabase</span>
+                                <span>Gemini AI</span>
+                            </div>
+                            <!-- <div class="project-links">
+                            
+                                
+                            </div> -->
+                        </div>
+                    </div><div class="project-card">
+                        <div class="project-image" data-category="Web App">
+                            <img src="images/project-kadane.png" alt="Kadane's Algorithm Visualizer">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/Kadane-Algorithm-Visualization.git" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://kool-k.github.io/Kadane-Algorithm-Visualization/" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>
+                                <i class="fas fa-wave-square project-icon"></i>
+                                Kadane's Algorithm Visualizer
+                            </h3>
+                            <p>
+                                An interactive educational web application with custom animations
+                                that visualises the step-by-step execution of Kadane's algorithm
+                                for finding the maximum subarray sum.
+                            </p>
+                            <div class="project-tech">
+                                <span>JavaScript (ES6+)</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Kool-K/Kadane-Algorithm-Visualization.git" class="btn-link" target="_blank"
+                                    rel="noopener noreferrer">
+                                    View Code
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                
+                            
+                                <a href="https://kool-k.github.io/Kadane-Algorithm-Visualization/" class="btn-link" target="_blank"
+                                    rel="noopener noreferrer">
+                                    Live Demo
+                                    <i class="fas fa-external-link-alt"></i>
                                 </a>
                             </div>
                         </div>
@@ -777,11 +1128,51 @@
                 <div class="timeline-container">
                     <div class="timeline-item">
                         <div class="timeline-content">
+                            <div class="timeline-date">May 2026 – Jul 2026</div>
+                            <div class="timeline-type work">💼 Internship</div>
+                            <h3>Project Intern</h3>
+                            <h4>Oracle Financial Services Software (OFSS)</h4>
+                            <p>
+                                Joining Oracle Financial Services Software (an Oracle company) as a
+                                Project Intern for two months. More details to follow as the
+                                internship begins on 27 May 2026.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <div class="timeline-date">Apr 2026</div>
+                            <div class="timeline-type work">💼 Internship</div>
+                            <h3>iOS Developer Intern</h3>
+                            <h4>Infosys</h4>
+                            <p>
+                                Built iOS applications for boutique management and e-commerce,
+                                featuring automated taxation, inventory synchronisation, and Agile
+                                delivery via Jira. Technologies: Swift, SwiftUI, Supabase.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <div class="timeline-date">Oct 2024 – Jan 2026</div>
+                            <div class="timeline-type work">💼 Freelance</div>
+                            <h3>Full-Stack Developer</h3>
+                            <h4>Freelance (Sangli Creations &amp; Hitaayu Clinic)</h4>
+                            <p>
+                                Engineered responsive web applications for two clients: a persistent
+                                e-commerce SPA with WhatsApp checkout for Sangli Creations, and a
+                                performance-optimised website for Hitaayu Clinic. Technologies:
+                                HTML5, CSS3, JavaScript, Bootstrap.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
                             <div class="timeline-date">2023 - 2027</div>
                             <h3>B.Tech in Computer Science</h3>
                             <h4>MIT World Peace University</h4>
                             <p>
-                                Currently maintaining a 9.51 CGPA while building a strong
+                                Currently maintaining a 9.56 CGPA while building a strong
                                 foundation in CS fundamentals including Data Structures,
                                 Algorithms, OS, DBMS, and Computer Networks.
                             </p>
@@ -790,12 +1181,13 @@
                     <div class="timeline-item">
                         <div class="timeline-content">
                             <div class="timeline-date">Dec 2024 - Feb 2025</div>
+                            <div class="timeline-type work">💼 Internship</div>
                             <h3>AIML Intern</h3>
                             <h4>AICTE</h4>
                             <p>
-                                Developed a machine learning model using Python and NLP
-                                techniques to effectively detect and classify spam messages
-                                with high accuracy.
+                                Developed an NLP-based Automated Text Classifier using Python,
+                                Scikit-learn, and Pandas achieving 97% accuracy in classifying
+                                unstructured text data.
                             </p>
                         </div>
                     </div>
@@ -805,8 +1197,8 @@
                             <h3>P.V. Krishnamurthy Award</h3>
                             <h4>Academic Achievement</h4>
                             <p>
-                                Awarded for securing the 1st rank among all computer branches
-                                in the first year of my B.Tech program.
+                                Gold Medalist — secured 1st rank among all computer branches
+                                for both 1st and 2nd Year of B.Tech.
                             </p>
                         </div>
                     </div>
@@ -839,9 +1231,8 @@
                             <h3>Competitive Programming</h3>
                             <h4>Codec Society Coordinator</h4>
                             <p>
-                                I contribute actively in building and supporting the
-                                competitive programming community in our college through
-                                mentorship and events.
+                                Mentoring students in their competitive programming journey
+                                by conducting sessions and sharing resources.
                             </p>
                         </div>
                     </div>
@@ -850,15 +1241,13 @@
         </section>
         <section class="achievements" id="achievements">
             <div class="container">
-                <div class="section-title">
-                    <div class="section-header-container">
-                        <h2>My Achievements</h2>
-                        <a href="https://www.linkedin.com/in/ketakik17/details/certifications/"
-                            class="section-header-link" target="_blank" rel="noopener noreferrer">
-                            View All Certifications
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                    </div>
+                <div class="section-title achievements-title">
+                    <h2>My Achievements</h2>
+                    <a href="https://www.linkedin.com/in/ketakik17/details/certifications/"
+                        class="section-header-link" target="_blank" rel="noopener noreferrer">
+                        View All Certifications
+                        <i class="fab fa-linkedin"></i>
+                    </a>
                     <p>Milestones that mark my journey through the tech universe</p>
                 </div>
                 <div class="achievements-grid">
@@ -934,6 +1323,27 @@
                         <p>
                             Critical Thinking, Problem Solving, Teamwork & Collaboration
                         </p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fab fa-aws"></i>
+                        </div>
+                        <h3>AWS ML Foundations</h3>
+                        <p>AWS Foundations – Machine Learning Basics certification</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <h3>Google Student Ambassador</h3>
+                        <p>Official Google Student Ambassador for my college, promoting Google technologies and developer initiatives.</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>Gold Medalist – 1st &amp; 2nd Year</h3>
+                        <p>Secured 1st Rank among all B.Tech computer branches for two consecutive years</p>
                     </div>
                 </div>
             </div>

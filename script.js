@@ -243,11 +243,12 @@ document.addEventListener("DOMContentLoaded", function () {
         "Prompt Engineering": "Skilled in designing and refining effective prompts for large language models like Google Gemini, ChatGPT to achieve specific, nuanced, and high-quality outputs.",
         "Jira": "Agile project management and issue tracking using Jira. Experience in managing sprint workflows and tracking project progress.",
         "SwiftUI": "Developing modern, responsive, and intuitive iOS applications using SwiftUI framework.",
-        "HTML/CSS": "Proficient in semantic HTML5 and modern CSS3 including Flexbox, CSS Grid, animations, and responsive design. Used in every web project to craft pixel-perfect layouts.",
+        "HTML/CSS": "Proficient in semantic HTML5, modern CSS3 (Flexbox, Grid, animations, responsive design), and Tailwind CSS utility-first styling. Used across every web project to craft pixel-perfect, responsive layouts.",
         "Figma": "Designing high-fidelity UI prototypes and component systems in Figma. Used for wireframing, design handoffs, and rapid iteration before development.",
         "Supabase": "Backend-as-a-service for iOS and web projects — Supabase provides real-time PostgreSQL databases, authentication, and storage used in Handle and Guide apps.",
         "Bootstrap": "Rapid frontend development using Bootstrap's responsive grid and component library. Used in freelance client projects for fast, cross-browser-compatible layouts.",
-        "Java": "Core Java programming for object-oriented design, data structures, and algorithms. Foundation language studied in B.Tech curriculum."
+        "Java": "Core Java programming for object-oriented design, data structures, and algorithms. Foundation language studied in B.Tech curriculum.",
+        "FFmpeg": "Open-source multimedia framework for handling video, audio, and other multimedia files and streams."
     };
 
     const skillStars = document.querySelectorAll('.skill-star');
@@ -318,7 +319,9 @@ document.addEventListener("DOMContentLoaded", function () {
             [20, 17], // Bootstrap ↔ HTML/CSS
             [20, 3],  // Bootstrap ↔ JavaScript
             [21, 1],  // Java ↔ C++
-            [21, 13]  // Java ↔ Competitive Programming
+            [21, 13],  // Java ↔ Competitive Programming
+            [22, 0],  // FFmpeg ↔ Python
+            [22, 7]   // FFmpeg ↔ FastAPI
         ];
 
         const constellationRect = constellation.getBoundingClientRect();

@@ -740,7 +740,6 @@ nav {
   transition: all 0.4s ease;
 }
 
-/* Star positions */
 .skill-star:nth-child(1)  { top: 15%; left: 25%; }
 .skill-star:nth-child(2)  { top: 35%; left: 75%; }
 .skill-star:nth-child(3)  { top: 75%; left: 15%; }
@@ -758,6 +757,12 @@ nav {
 .skill-star:nth-child(15) { top: 45%; left: 80%; }
 .skill-star:nth-child(16) { top: 90%; left: 45%; }
 .skill-star:nth-child(17) { top: 55%; left: 90%; }
+.skill-star:nth-child(18) { top: 80%; left: 35%; }
+.skill-star:nth-child(19) { top: 15%; left: 65%; }
+.skill-star:nth-child(20) { top: 50%; left: 55%; }
+.skill-star:nth-child(21) { top: 75%; left: 75%; }
+.skill-star:nth-child(22) { top: 35%; left: 40%; }
+.skill-star:nth-child(23) { top: 60%; left: 30%; }
 
 .connection {
   position: absolute;

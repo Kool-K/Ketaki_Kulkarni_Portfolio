@@ -248,7 +248,9 @@ document.addEventListener("DOMContentLoaded", function () {
         "Supabase": "Backend-as-a-service for iOS and web projects — Supabase provides real-time PostgreSQL databases, authentication, and storage used in Handle and Guide apps.",
         "Bootstrap": "Rapid frontend development using Bootstrap's responsive grid and component library. Used in freelance client projects for fast, cross-browser-compatible layouts.",
         "Java": "Core Java programming for object-oriented design, data structures, and algorithms. Foundation language studied in B.Tech curriculum.",
-        "FFmpeg": "Open-source multimedia framework for handling video, audio, and other multimedia files and streams."
+        "FFmpeg": "Open-source multimedia framework for handling video, audio, and other multimedia files and streams.",
+        "REST APIs": "Designing, architecting, and consuming high-performance RESTful APIs. Proficient in HTTP methods, status codes, schema validation, authentication, and interactive OpenAPI/Swagger documentation.",
+        "Web Scraping": "Extracting structured web data through browser-less scraping, internal API reverse-engineering, session cookie handling, CSRF token management, and high-performance asynchronous HTTP requests (HTTPX/HTTP/2)."
     };
 
     const skillStars = document.querySelectorAll('.skill-star');
@@ -321,7 +323,14 @@ document.addEventListener("DOMContentLoaded", function () {
             [21, 1],  // Java ↔ C++
             [21, 13],  // Java ↔ Competitive Programming
             [22, 0],  // FFmpeg ↔ Python
-            [22, 7]   // FFmpeg ↔ FastAPI
+            [22, 7],  // FFmpeg ↔ FastAPI
+            [23, 7],  // REST APIs ↔ FastAPI
+            [23, 0],  // REST APIs ↔ Python
+            [23, 5],  // REST APIs ↔ SQL
+            [23, 19], // REST APIs ↔ Supabase
+            [24, 0],  // Web Scraping ↔ Python
+            [24, 7],  // Web Scraping ↔ FastAPI
+            [24, 23]  // Web Scraping ↔ REST APIs
         ];
 
         const constellationRect = constellation.getBoundingClientRect();

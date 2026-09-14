@@ -763,6 +763,8 @@ nav {
 .skill-star:nth-child(21) { top: 75%; left: 75%; }
 .skill-star:nth-child(22) { top: 35%; left: 40%; }
 .skill-star:nth-child(23) { top: 60%; left: 30%; }
+.skill-star:nth-child(24) { top: 38%; left: 66%; }
+.skill-star:nth-child(25) { top: 48%; left: 18%; }
 
 .connection {
   position: absolute;
@@ -970,16 +972,23 @@ nav {
   letter-spacing: 0.3px;
 }
 
+.project-content .project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
 .btn-link {
   color: var(--accent);
   text-decoration: none;
   font-weight: 600;
-  margin-right: 20px;
   transition: all 0.3s;
   display: inline-flex;
   align-items: center;
   gap: 5px;
   font-size: 0.9rem;
+  white-space: nowrap;
 }
 
 .btn-link:hover {
@@ -1887,8 +1896,8 @@ footer::before {
   .project-tech span { font-size: 10px; padding: 3px 8px; }
 
   /* Project links — stack on very small */
-  .project-links { flex-wrap: wrap; gap: 8px; }
-  .project-links .btn-link { font-size: 12px; padding: 7px 14px; }
+  .project-content .project-links { gap: 10px; }
+  .project-links .btn-link { font-size: 12px; }
 
   /* Footer social row wrap */
   .social-links { flex-wrap: wrap; justify-content: center; gap: 12px; }

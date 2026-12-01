@@ -250,7 +250,13 @@ document.addEventListener("DOMContentLoaded", function () {
         "Java": "Core Java programming for object-oriented design, data structures, and algorithms. Foundation language studied in B.Tech curriculum.",
         "FFmpeg": "Open-source multimedia framework for handling video, audio, and other multimedia files and streams.",
         "REST APIs": "Designing, architecting, and consuming high-performance RESTful APIs. Proficient in HTTP methods, status codes, schema validation, authentication, and interactive OpenAPI/Swagger documentation.",
-        "Web Scraping": "Extracting structured web data through browser-less scraping, internal API reverse-engineering, session cookie handling, CSRF token management, and high-performance asynchronous HTTP requests (HTTPX/HTTP/2)."
+        "Web Scraping": "Extracting structured web data through browser-less scraping, internal API reverse-engineering, session cookie handling, CSRF token management, and high-performance asynchronous HTTP requests (HTTPX/HTTP/2).",
+        "TypeScript": "Building strictly typed React and Next.js web applications across full-stack platforms including HBook, WealthCitra, and Jerry, using Zod schema validation and shared client/API contracts.",
+        "Next.js": "Developing full-stack production apps with Next.js App Router, Server Components, Route Handlers, SSR, and scheduled API workflows in HBook, Jerry, and JanMat.",
+        "Tailwind CSS": "Crafting responsive, accessible interfaces rapidly using Tailwind CSS (v3 & v4) and modern component primitives across HBook, WealthCitra, and VDescribe.",
+        "PWA & Web Push": "Engineering installable Progressive Web Apps with custom Service Workers (next-pwa), offline fallbacks, device contact import, and VAPID Web Push notifications in HBook.",
+        "Vercel": "Deploying production web platforms and serverless APIs on Vercel with environment secret management, preview deployments, and scheduled Cron jobs for clinic notifications.",
+        "Pandas & Data Visualization": "Building quantitative analytics pipelines with Pandas, NumPy, CAS PDF parsing, and Monte Carlo goal simulations alongside interactive Recharts and Chart.js visualizations in WealthCitra and Zorvyn."
     };
 
     const skillStars = document.querySelectorAll('.skill-star');
@@ -280,10 +286,17 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     skillStars.forEach(star => {
-        star.addEventListener('click', () => {
+        const activateStar = () => {
             const skill = star.getAttribute('data-skill');
             showSkillInfo(skill, true); // scroll=true when user clicks
             document.querySelector('.constellation-container')?.classList.add('interacted');
+        };
+        star.addEventListener('click', activateStar);
+        star.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                activateStar();
+            }
         });
     });
 
@@ -330,7 +343,29 @@ document.addEventListener("DOMContentLoaded", function () {
             [23, 19], // REST APIs ↔ Supabase
             [24, 0],  // Web Scraping ↔ Python
             [24, 7],  // Web Scraping ↔ FastAPI
-            [24, 23]  // Web Scraping ↔ REST APIs
+            [24, 23], // Web Scraping ↔ REST APIs
+            // HBook & WealthCitra skill connections
+            [25, 3],  // TypeScript ↔ JavaScript
+            [25, 4],  // TypeScript ↔ React
+            [25, 26], // TypeScript ↔ Next.js
+            [25, 23], // TypeScript ↔ REST APIs
+            [26, 4],  // Next.js ↔ React
+            [26, 19], // Next.js ↔ Supabase
+            [26, 28], // Next.js ↔ PWA & Web Push
+            [26, 29], // Next.js ↔ Vercel
+            [27, 17], // Tailwind CSS ↔ HTML/CSS
+            [27, 4],  // Tailwind CSS ↔ React
+            [27, 26], // Tailwind CSS ↔ Next.js
+            [28, 3],  // PWA & Web Push ↔ JavaScript
+            [28, 26], // PWA & Web Push ↔ Next.js
+            [28, 29], // PWA & Web Push ↔ Vercel
+            [29, 10], // Vercel ↔ Git
+            [29, 26], // Vercel ↔ Next.js
+            [29, 19], // Vercel ↔ Supabase
+            [30, 0],  // Pandas & Data Visualization ↔ Python
+            [30, 7],  // Pandas & Data Visualization ↔ FastAPI
+            [30, 12], // Pandas & Data Visualization ↔ ML
+            [30, 4]   // Pandas & Data Visualization ↔ React
         ];
 
         const constellationRect = constellation.getBoundingClientRect();

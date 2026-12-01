@@ -14,7 +14,7 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="icon" href="images/codingdp.jpeg">
-    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="stylesheet" href="styles.css?v=3">
 </head>
 
 <body>
@@ -229,6 +229,30 @@
                             <i class="fas fa-spider"></i>
                             <div class="skill-dot"></div>
                         </div>
+                        <div class="skill-star" data-skill="TypeScript" title="TypeScript" aria-label="TypeScript" role="button" tabindex="0">
+                            <i class="fas fa-file-code"></i>
+                            <div class="skill-dot"></div>
+                        </div>
+                        <div class="skill-star" data-skill="Next.js" title="Next.js" aria-label="Next.js" role="button" tabindex="0">
+                            <i class="fas fa-layer-group"></i>
+                            <div class="skill-dot"></div>
+                        </div>
+                        <div class="skill-star" data-skill="Tailwind CSS" title="Tailwind CSS" aria-label="Tailwind CSS" role="button" tabindex="0">
+                            <i class="fas fa-wind"></i>
+                            <div class="skill-dot"></div>
+                        </div>
+                        <div class="skill-star" data-skill="PWA & Web Push" title="PWA &amp; Web Push" aria-label="PWA &amp; Web Push" role="button" tabindex="0">
+                            <i class="fas fa-bell"></i>
+                            <div class="skill-dot"></div>
+                        </div>
+                        <div class="skill-star" data-skill="Vercel" title="Vercel" aria-label="Vercel" role="button" tabindex="0">
+                            <i class="fas fa-rocket"></i>
+                            <div class="skill-dot"></div>
+                        </div>
+                        <div class="skill-star" data-skill="Pandas & Data Visualization" title="Pandas &amp; Data Visualization" aria-label="Pandas &amp; Data Visualization" role="button" tabindex="0">
+                            <i class="fas fa-chart-area"></i>
+                            <div class="skill-dot"></div>
+                        </div>
                     </div>
                     <div class="skill-info-display">
                         <h2 class="skill-info-name">Select a skill</h2>
@@ -249,6 +273,48 @@
                     </p>
                 </div>
                 <div class="projects-container">
+
+                    <!-- HBook (Hitaayu Book) -->
+                    <article class="project-card">
+                        <div class="project-image" data-category="SaaS / PWA">
+                            <img src="images/project-hbook.png" alt="HBook — Patient Appointment &amp; Follow-up Management PWA">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/Kool-K/HBook" target="_blank" rel="noopener noreferrer" title="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://hbook-five.vercel.app/" target="_blank" rel="noopener noreferrer" title="View Live">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>
+                                <i class="fas fa-calendar-check project-icon"></i>
+                                HBook – Clinic Follow-up Scheduler
+                            </h3>
+                            <p>
+                                A mobile-first, installable Progressive Web App built for an Ayurvedic clinic to manage patient follow-up workflows. Features atomic server-side follow-up numbering, a multi-view calendar, bilingual 1-click WhatsApp reminders, device contact import, and automated IST notifications via Web Push (VAPID) and SMTP email powered by Supabase RLS &amp; Vercel Cron.
+                            </p>
+                            <div class="project-tech">
+                                <span>Next.js 15</span>
+                                <span>TypeScript</span>
+                                <span>Supabase RLS</span>
+                                <span>Tailwind CSS</span>
+                                <span>PWA &amp; Web Push</span>
+                                <span>Vercel Cron</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Kool-K/HBook" class="btn-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i> Source Code
+                                </a>
+                                <a href="https://hbook-five.vercel.app/" class="btn-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i> View Live
+                                </a>
+                            </div>
+                        </div>
+                    </article>
 
                     <!-- LinkedIn Voyager REST API -->
                     <div class="project-card">
@@ -1217,6 +1283,17 @@
                 <div class="timeline-container">
                     <div class="timeline-item">
                         <div class="timeline-content">
+                            <div class="timeline-date">Aug 2026 – Present</div>
+                            <div class="timeline-type work">💼 Internship</div>
+                            <h3>Full-Stack &amp; AI Developer Intern</h3>
+                            <h4>WealthCitra</h4>
+                            <p>
+                                Engineering WealthCitra, an AI-powered wealth-management platform for Indian investors featuring automated CAMS/Karvy CAS PDF statement parsing, XIRR &amp; portfolio analytics, Monte Carlo goal projections, and Iris—a conversational AI advisor built with Google Gemini. Stack: React, TypeScript, Tailwind CSS, FastAPI, Pandas, Recharts, and JWT-scoped Supabase RLS.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
                             <div class="timeline-date">May 2026 – Jul 2026</div>
                             <div class="timeline-type work">💼 Internship</div>
                             <h3>Project Intern</h3>
@@ -1513,7 +1590,7 @@
             </p>
         </div>
     </footer>
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=3"></script>
 </body>
 
 </html>

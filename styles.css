@@ -718,11 +718,18 @@ nav {
 }
 
 .skill-star:hover,
+.skill-star:focus-visible,
 .skill-star.active {
   transform: scale(1.3);
   color: #fff;
   filter: drop-shadow(0 0 25px rgba(74,144,226,0.7));
   animation-play-state: paused;
+  outline: none;
+}
+
+.skill-star:focus-visible {
+  box-shadow: 0 0 0 2px rgba(147, 197, 253, 0.75);
+  border-radius: 50%;
 }
 
 @keyframes star-pulse {
@@ -765,6 +772,12 @@ nav {
 .skill-star:nth-child(23) { top: 60%; left: 30%; }
 .skill-star:nth-child(24) { top: 38%; left: 66%; }
 .skill-star:nth-child(25) { top: 48%; left: 18%; }
+.skill-star:nth-child(26) { top: 6%;  left: 37%; }
+.skill-star:nth-child(27) { top: 88%; left: 62%; }
+.skill-star:nth-child(28) { top: 90%; left: 22%; }
+.skill-star:nth-child(29) { top: 5%;  left: 78%; }
+.skill-star:nth-child(30) { top: 32%; left: 89%; }
+.skill-star:nth-child(31) { top: 44%; left: 5%;  }
 
 .connection {
   position: absolute;
